@@ -6,7 +6,7 @@ Hello everyone! My name is Karyna Zubko.
 
 
 
-<p> I am a certified Business Intelligence and Product Analyst with expertise in analyzing Product and Finance data, coming from Prop-tech and Media products. Feel free to explore my portfolio to overview more projects. I am passionate about data and knowledge about how things work, whether that be studying and researching business metrics, data leveraging techniques, and machine learning methods. </p>
+<p> I am a certified Business Intelligence and Product Analyst with expertise in analyzing Product and Finance data, coming from Prop-tech and E-commerce projects. Feel free to explore my portfolio to overview more projects. I am passionate about data and knowledge about how things work, whether that be studying and researching business metrics, data leveraging techniques, and machine learning methods. </p>
 
 
 
@@ -17,7 +17,7 @@ Hello everyone! My name is Karyna Zubko.
 ### Click below to explore my CV
 
 <p align="center">
-<a href="https://github.com/KarinaZubko/Portfolio/blob/main/images/Zubko_Karyna_CV.pdf"><img src="images/CV_header.png"></a></p>
+<a href="https://github.com/KarinaZubko/Portfolio/blob/main/images/Karyna_Zubko-CV.pdf"></a></p>
 
 <hr>
 
@@ -25,7 +25,7 @@ Hello everyone! My name is Karyna Zubko.
 ### My Professional Experience 
 <p align="left">
 <a href="https://www.linkedin.com/in/karina-zubko/">LinkedIn</a>
-  <p> Certified Business Intelligence and Product Analyst with 4 years of experience turning data into actionable insights. Skilled in analyzing Product and Finance data to optimize performance and drive strategic decisions. I excel in bridging teams through clear communication and delivering data-driven solutions that achieve measurable results. Work in real estate, finance, e-commerce, and user behavior data domains.</p>
+  <p> Certified specialist with 5 years of experience turning data into actionable insights and creating processes. Skilled in analyzing Product, Finance, Marketing data to optimize performance and drive strategic decisions. I excel in bridging teams through clear communication and delivering data-driven solutions that achieve measurable results. Work in real estate, finance, e-commerce, and user behavior data domains.</p>
 
 
 # My Past Projects
