@@ -17,7 +17,7 @@ Hello everyone! My name is Karyna Zubko.
 ### Click below to explore my CV
 
 <p align="center">
-<a href="https://github.com/KarinaZubko/Portfolio/blob/main/images/Karyna_Zubko-CV.pdf">Resume</a></p>
+<a href="https://github.com/KarinaZubko/Portfolio/blob/main/images/Karyna_Zubko-CV.pdf">📃 Resume 📃</a></p>
 
 <hr>
 
